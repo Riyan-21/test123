@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedBlack Studio - Creative Design Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-red">Red</span><span class="logo-black">Black</span>
+                <span class="logo-subtitle">Studio</span>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Creative Designs, Bold Impact.</h1>
+            <p class="hero-subtitle fade-in">Graphic design, digital posters, merchandise, packaging & more.</p>
+            <div class="hero-buttons fade-in">
+                <a href="#portfolio" class="btn btn-primary">See Our Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive design solutions for your brand</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Annual Event Package</h3>
+                    <p>All your event posters for the whole year in one bundle. Custom designs, consistent branding, and budget-friendly!</p>
+                    <button class="service-btn" data-service="Event Package">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Graphic Designing</h3>
+                    <p>Professional visual design solutions that bring your brand to life with creativity and precision.</p>
+                    <button class="service-btn" data-service="Graphic Designing">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Posters & Banners</h3>
+                    <p>Eye-catching posters and banners designed to capture attention and deliver your message effectively.</p>
+                    <button class="service-btn" data-service="Posters & Banners">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>T-Shirt & Merchandise Design</h3>
+                    <p>Custom apparel and merchandise designs that represent your brand with style and originality.</p>
+                    <button class="service-btn" data-service="T-Shirt & Merchandise Design">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Product Packaging Design</h3>
+                    <p>Innovative packaging solutions that protect your product and enhance shelf appeal.</p>
+                    <button class="service-btn" data-service="Product Packaging Design">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Social Media Content</h3>
+                    <p>Engaging social media graphics that boost your online presence and drive engagement.</p>
+                    <button class="service-btn" data-service="Social Media Content">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Brochures, Flyers & Catalogues</h3>
+                    <p>Professional print materials that communicate your message with clarity and visual appeal.</p>
+                    <button class="service-btn" data-service="Brochures, Flyers & Catalogues">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Brand Logo Design</h3>
+                    <p>Professional personalized logo that shines and symbolizes your brand value.</p>
+                    <button class="service-btn" data-service="Logo Design">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Infographics & Presentations</h3>
+                    <p>Data visualization and presentations that make complex information easy to understand.</p>
+                    <button class="service-btn" data-service="Infographics & Presentations">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Motion Graphics & Video Editing</h3>
+                    <p>Dynamic motion graphics and video content that captivate and engage your audience.</p>
+                    <button class="service-btn" data-service="Motion Graphics & Video Editing">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>Custom Illustrations & Artwork</h3>
+                    <p>Unique illustrations and artwork tailored to your brand's personality and vision.</p>
+                    <button class="service-btn" data-service="Custom Illustrations & Artwork">Get Started</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-buromobelexperte"></i>
+                    </div>
+                    <h3>Many More</h3>
+                    <p>Not limited to these only. You got idea we got solutions.</p>
+                    <button class="service-btn" data-service="Many More">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Portfolio</h2>
+                <p class="section-subtitle">Recent projects that showcase our creativity</p>
+            </div>
+            <div class="portfolio-grid">
+                <a href="branding.html" class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="attached_assets/Index_Images/brandDesign.webp" alt="">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Logo Design</h3>
+                        <p>Unique and timeless brand identities.</p>
+                    </div>
+                </a>
+                <a href="packaging.html" class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="attached_assets/Index_Images/brandDesign.webp" alt="">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Event Posters</h3>
+                        <p>Bold visuals for festivals & programs.</p>
+                    </div>
+                </a>
+                <a href="social-media.html" class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #dc143c, #000000);">
+                            <i class="fas fa-image"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Merchandise</h3>
+                        <p>Custom T-shirts, mugs & accessories.</p>
+                    </div>
+                </a>
+                <a href="web-design.html" class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #8b0000, #dc143c);">
+                            <i class="fas fa-image"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Packaging</h3>
+                        <p>Eye-catching product designs that sell.</p>
+                    </div>
+                </a>
+                <a href="posters.html" class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #434343, #000000);">
+                            <i class="fas fa-image"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Motion Graphics</h3>
+                        <p>Animated content for digital campaigns.</p>
+                    </div>
+                </a>
+                <a href="merchandise.html" class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #dc143c, #434343);">
+                            <i class="fas fa-image"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Brochures & Flyers</h3>
+                        <p>Professional print-ready designs.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About RedBlack Studio</h2>
+                    <p class="about-description">We are a creative design agency passionate about transforming ideas into impactful visuals. With a team of talented designers and strategists, we deliver innovative solutions that elevate brands and captivate audiences.</p>
+                    <p class="about-mission"><strong>Our Mission:</strong> We transform ideas into impactful visuals.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-element">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="visual-element">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="visual-element">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-subtitle">What sets us apart from the rest</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Creative Excellence</h3>
+                    <p>Award-winning designs that push boundaries and deliver exceptional results for every project.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Versatility</h3>
+                    <p>From print to digital, we master all mediums and adapt to your unique needs seamlessly.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>End-to-End Service</h3>
+                    <p>Complete design solutions from concept to delivery, ensuring a smooth and hassle-free experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Affordable & Professional</h3>
+                    <p>Premium quality design services at competitive prices, delivering maximum value for your investment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's create something amazing together</p>
+            </div>
+            <div class="contact-content">
+             <form class="contact-form" id="contactForm" 
+      action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfkNimpVG8XZble1H0Tu1DTlMNKna_yGmvgVSVHQhILOWgG3A/formResponse" 
+      method="POST" target="hidden_iframe" onsubmit="submitted=true;">
+
+    <!-- Hidden input for service type (hardcoded) -->
+    <input type="hidden" id="contactServiceType" name="entry.1341785033" value="Get In Touch">
+
+    <div class="form-group">
+        <input type="text" id="name" name="entry.305347181" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+        <input type="email" id="email" name="entry.1027419320" placeholder="Your Email" required>
+    </div>
+    <div class="form-group">
+        <textarea style="resize: none;" id="message" name="entry.409331510" rows="6" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Send Message</button>
+
+    <!-- Hidden iframe to prevent redirect -->
+    <iframe name="hidden_iframe" style="display:none;"></iframe>
+</form>
+
+                <div class="contact-info">
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 RedBlack Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="serviceModal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+            <div id="formContainer">
+                <h2 class="modal-title">Get Started</h2>
+                <p class="modal-subtitle">Tell us about your project</p>
+                <form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfkNimpVG8XZble1H0Tu1DTlMNKna_yGmvgVSVHQhILOWgG3A/formResponse" 
+                      method="POST" target="hidden_iframe" id="serviceForm">
+                    
+                    <!-- Hidden field for Service Type -->
+                    <input type="hidden" id="serviceType" name="entry.1341785033">
+                    
+                    <div class="modal-form-group">
+                        <input type="text" id="modalName" name="entry.305347181" placeholder="Your Name" required>
+                    </div>
+                    <div class="modal-form-group">
+                        <input type="email" id="modalEmail" name="entry.1027419320" placeholder="Your Email" required>
+                    </div>
+                    <div class="modal-form-group">
+                        <textarea id="modalMessage" name="entry.409331510" rows="4" placeholder="Tell us about your requirements" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary modal-submit">Submit Request</button>
+                </form>
+
+                <!-- Hidden iframe to prevent redirect -->
+                <iframe name="hidden_iframe" style="display:none;" id="hidden_iframe"></iframe>
+            </div>
+
+            <div id="thankYouContainer" style="display: none;">
+                <div class="thank-you-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2 class="modal-title">Thank You!</h2>
+                <p class="thank-you-message">We've received your request and will get back to you shortly.</p>
+                <button class="btn btn-secondary modal-close-btn">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
